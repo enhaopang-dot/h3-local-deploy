@@ -4,6 +4,14 @@
 
 **关键词**：MiniMax H3 · 本地部署 · AI 视频生成 · Local Video Generation · ComfyUI · 图生视频 · 文生视频 · 参考图生视频 · 视频复刻 · INT8 量化 · CUDA · PyTorch · DGX Spark · ARM64 · 16GB 显存 · 自托管 · Self-hosted · 工作流模板 · i2v · t2v · r2v
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![面板界面示意](docs/preview.png)
+
+> 界面示意：本地面板；服务未启动时也能打开，页面会提示先启动 ComfyUI。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
